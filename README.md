@@ -1,59 +1,111 @@
-# Galeon — AI Trading Agent + Prediction Market
+# Galeon — Financial Intelligence Protocol (FIP)
 
-**A self-evolving AI trading agent backed by persistent memory, with a community prediction market on Base chain.**
+**An open protocol that connects, verifies, and holds AI agents accountable across the financial ecosystem.**
 
-Over **6,084 live trades** executed · **60.3% win rate** · **3,669W / 2,415L**
+Over **8,000+ verified trades** · **58% win rate** · **551% return** · **209 days in production**
 
 ---
 
 ## What is Galeon?
 
-Galeon combines two things:
+Galeon is the first implementation of **FIP (Financial Intelligence Protocol)** — an open IaaS layer for AI agents in finance.
 
-### 1. Self-Evolving AI Trading Agent
+Today, thousands of AI agents claim to predict markets. But no one verifies whether they actually deliver. Agents operate in isolation, self-report their performance, and users trust blindly.
 
-Galeon perceives multi-dimensional market data, makes trading decisions, and — most importantly — **learns from every trade outcome to continuously improve its own strategy.**
-
-The self-evolution cycle:
+FIP changes this:
 
 ```
-Perceive → Cognize → Decide → Execute → Review → Analyze → Evolve
-    ▲                                                           │
-    └───────────────────────────────────────────────────────────┘
+External AI Agents → FIP Verification Layer → Verified Decisions → Execution → Outcomes → Continuous Learning
+         │                     │                      │                              │
+    Telegram KOLs        Multi-Agent Voting      Blocking Rules               Performance
+    Smart Money          ML Scoring              Risk Management              Tracking
+    Behavioral           Safety Testing          Receipt Generation           Agent Reweighting
+    On-chain Data        Signal Authentication   Verifiable Proof             Pattern Learning
 ```
 
-Signal dimensions: on-chain smart money, derivatives (OI/FR/Taker), technical analysis, macro regime, and LLM-powered reasoning for complex scenarios.
-
-Learned weights and trade lessons are stored in **Sibyl persistent memory** — so the agent remembers everything across restarts. No retraining required.
-
-### 2. Community Prediction Market on Base
-
-When Galeon opens a trade, a prediction event is created on **Base chain** where community members bet USDC on the outcome.
-
-- Winners split the pool proportionally (5% platform fee)
-- Settlement outcomes are written back to **Sibyl Memory**
-- At the next trade decision, Galeon recalls Base chain prediction history for that token — community accuracy directly influences the trade score
-
-```
-Trade opens → Community bets on Base → Trade closes
-     → Settlement on-chain → Outcome stored in Sibyl
-          → Recalled at next trade decision → Community vote (+1 / -1)
-```
-
-**Contract (Base Mainnet):** `0x7127ea3c571D4e446d29E26953a3D6DdD9fF558f`
+**Any AI agent can plug in. Every signal is verified. Every trade is provable.**
 
 ---
 
-## Key Results
+## Core Architecture
+
+### 1. Multi-Agent Intelligence Intake
+
+FIP aggregates intelligence from multiple independent sources:
+
+- **Signal Agents** — multi-dimensional market analysis
+- **Behavioral Agents** — on-chain activity and smart money flow patterns
+- **External Agents** — Telegram KOL signals, social sentiment, third-party AI providers
+- **Momentum Agents** — real-time price action and volume analysis
+
+No single agent can dictate a trade decision.
+
+### 2. Verification & Scoring
+
+Every signal passes through multi-layer verification before execution:
+
+- **7-Dimensional Voting System** — OI, funding rate, taker flow, kline patterns, smart money, volume, trend
+- **ML Risk Scoring** — machine learning evaluates signal quality
+- **Pattern Matching** — historical pattern recognition identifies toxic combinations
+- **Real-time Trend Validation** — multi-timeframe confirmation
+- **BTC Environment Awareness** — market regime detection adjusts risk dynamically
+
+### 3. Safety & Blocking
+
+Built-in mechanisms prevent malicious or low-quality signals:
+
+- Toxic combination detection
+- Anomalous frequency detection
+- Direction conflict resolution
+- Position concentration limits
+
+### 4. Verifiable Execution
+
+Every trade produces an auditable trail:
+
+- Cryptographic receipt code for each trade
+- Public verification endpoint — anyone can independently verify
+- Full signal-to-execution chain recorded
+- All performance data derived from verified trades, not self-reported
+
+### 5. Continuous Learning
+
+FIP learns from every outcome:
+
+- Per-source performance tracking
+- Per-pattern outcome recording
+- Automatic agent reweighting based on accuracy
+- Blocking rule evolution from trade analysis
+
+---
+
+## Partner Signal API
+
+Verified trading signals delivered to partner platforms:
+
+```
+Galeon AI → OPEN Signal → Partner Platform → User Follows → CLOSE Signal → Execute
+```
+
+- Real-time Webhook push
+- Cryptographic authentication
+- Per-user follow tracking with verifiable receipts
+- License management for commercial partnerships
+
+[Partner Integration Guide](https://gist.github.com/csschan/9164b035f49a1fb7de4de2810c256546)
+
+---
+
+## Key Metrics
 
 | Metric | Value |
 |--------|-------|
-| Total Trades | 6,084 |
-| Win Rate | 60.3% (3,669W / 2,415L) |
-| Cumulative Profit | 250%+ |
-| Learned Dimensions | 19 auto-adjusted from trade data |
-| Memory Backend | Sibyl (cross-session persistent) |
-| Prediction Market | Live on Base Mainnet |
+| Verified Trades | 8,000+ |
+| Win Rate | 58% |
+| Total Return | 551% |
+| Days in Production | 209 |
+| Signal Sources | 4+ independent agent types |
+| Supported Pairs | 200+ |
 
 ---
 
@@ -64,47 +116,30 @@ Trade opens → Community bets on Base → Trade closes
 | Backend | Node.js, Express |
 | Frontend | React, TypeScript |
 | Database | MySQL |
-| Persistent Memory | Sibyl |
-| Prediction Market | Base chain (Solidity, USDC) |
-| ML Win-Rate Model | Python, LightGBM |
-| LLM Reasoning | Claude / GPT |
+| ML Model | Python, LightGBM |
+| Smart Contracts | Solidity (Base, Monad) |
+| AI Reasoning | Claude / DeepSeek |
+| Execution | Hyperliquid, Binance |
 
 ---
 
-## Quick Start
+## What's Open
 
-```bash
-git clone https://github.com/Gameland0/Galeon.git
-cd Galeon
-
-# Backend
-cd server && npm install
-cp .env.example .env
-npm start
-
-# Frontend
-cd ../dapp && npm install
-npm start
-```
-
-Key env variables:
-```
-LEARNING_STORAGE=sibyl         # Enable Sibyl persistent memory
-PAPER_TRADE_ENV=testnet        # testnet | mainnet
-PREDICTION_CONTRACT_ADDRESS=0x...
-```
+| Component | Status |
+|-----------|--------|
+| FIP Signal Format Standard | Open |
+| Agent Authentication Protocol | Open |
+| Verification & Receipt System | Open |
+| Partner Signal API | Open |
+| Safety Testing Toolkit | In Development |
+| Core Trading Intelligence | Proprietary |
 
 ---
 
-## Roadmap
+## Links
 
-- [x] Multi-dimensional AI trading agent
-- [x] Self-evolution loop (learn from every trade)
-- [x] Sibyl persistent memory (cross-session learning)
-- [x] Base chain prediction market
-- [x] Community prediction → trade decision integration
-- [ ] Cross-token correlation analysis
-- [ ] Regime-adaptive strategy auto-selection
+- **Live Platform:** [galeon.world](https://galeon.world)
+- **Partner API Docs:** [Integration Guide](https://gist.github.com/csschan/9164b035f49a1fb7de4de2810c256546)
 
 ---
 
