@@ -1,94 +1,74 @@
-# Galeon — Financial Intelligence Protocol (FIP)
+# Galeon — AI Trading Intelligence Platform
 
-**An open protocol that connects, verifies, and holds AI agents accountable across the financial ecosystem.**
+**Self-evolving AI trading agent with multi-agent verification, on-chain prediction market, and open signal infrastructure.**
 
-Over **8,000+ verified trades** · **58% win rate** · **551% return** · **209 days in production**
+**8,000+ verified trades** · **58% win rate** · **551% return** · **209 days in production**
 
 ---
 
 ## What is Galeon?
 
-Galeon is the first implementation of **FIP (Financial Intelligence Protocol)** — an open IaaS layer for AI agents in finance.
-
-Today, thousands of AI agents claim to predict markets. But no one verifies whether they actually deliver. Agents operate in isolation, self-report their performance, and users trust blindly.
-
-FIP changes this:
+Galeon is an AI-powered trading intelligence platform. It perceives market data from multiple sources, makes autonomous trading decisions, executes trades, and learns from every outcome to continuously improve.
 
 ```
-External AI Agents → FIP Verification Layer → Verified Decisions → Execution → Outcomes → Continuous Learning
-         │                     │                      │                              │
-    Telegram KOLs        Multi-Agent Voting      Blocking Rules               Performance
-    Smart Money          ML Scoring              Risk Management              Tracking
-    Behavioral           Safety Testing          Receipt Generation           Agent Reweighting
-    On-chain Data        Signal Authentication   Verifiable Proof             Pattern Learning
+        ┌──────────────────────────────────────────────────┐
+        │                  Galeon Platform                  │
+        │                                                  │
+        │  ┌─────────┐  ┌─────────┐  ┌────────────────┐  │
+        │  │  Galeon  │  │  FIP    │  │  Prediction    │  │
+        │  │  Brain   │  │  Agent  │  │  Market        │  │
+        │  │  (AI)    │  │  Verify │  │  (Base Chain)  │  │
+        │  └────┬─────┘  └────┬────┘  └───────┬────────┘  │
+        │       │              │               │           │
+        │  ┌────┴──────────────┴───────────────┴────────┐  │
+        │  │           Execution Layer                   │  │
+        │  │   Hyperliquid · Binance · Partner API      │  │
+        │  └────────────────────────────────────────────┘  │
+        └──────────────────────────────────────────────────┘
 ```
-
-**Any AI agent can plug in. Every signal is verified. Every trade is provable.**
 
 ---
 
-## Core Architecture
+## Platform Components
 
-### 1. Multi-Agent Intelligence Intake
+### Galeon Brain — AI Trading Agent
 
-FIP aggregates intelligence from multiple independent sources:
+The core intelligence engine. Perceives, decides, executes, and learns autonomously.
 
-- **Signal Agents** — multi-dimensional market analysis
-- **Behavioral Agents** — on-chain activity and smart money flow patterns
-- **External Agents** — Telegram KOL signals, social sentiment, third-party AI providers
-- **Momentum Agents** — real-time price action and volume analysis
+- **Multi-dimensional analysis** — OI, funding rate, taker flow, kline patterns, smart money, volume, trend
+- **7-dimensional voting system** — multiple signal sources vote independently, no single source dictates decisions
+- **ML risk scoring** — machine learning evaluates trade quality before execution
+- **Self-evolution** — learns from every trade outcome, adjusts weights, updates blocking rules automatically
+- **BTC environment awareness** — detects market regime (bull/bear/neutral) and adapts strategy in real-time
 
-No single agent can dictate a trade decision.
+### FIP — Financial Intelligence Protocol
 
-### 2. Verification & Scoring
+An open verification layer for external AI agents. Solves the problem: when multiple AI agents provide financial signals, how do you verify which ones are trustworthy?
 
-Every signal passes through multi-layer verification before execution:
+- **Agent authentication** — cryptographic identity, scoped permissions, IP-bound access
+- **Signal verification** — every external signal is scored and validated before it can influence decisions
+- **Safety blocking** — toxic combination detection, anomalous frequency detection, manipulation prevention
+- **Verifiable receipts** — every trade produces a cryptographic receipt (GL-XXXXXXXX) anyone can independently verify
+- **Continuous accountability** — agent performance tracked per source, per pattern, per market condition
 
-- **7-Dimensional Voting System** — OI, funding rate, taker flow, kline patterns, smart money, volume, trend
-- **ML Risk Scoring** — machine learning evaluates signal quality
-- **Pattern Matching** — historical pattern recognition identifies toxic combinations
-- **Real-time Trend Validation** — multi-timeframe confirmation
-- **BTC Environment Awareness** — market regime detection adjusts risk dynamically
+### Prediction Market — Community Intelligence (Base Chain)
 
-### 3. Safety & Blocking
+When Galeon opens a trade, a prediction event is created on Base chain. Community members stake on the outcome, and settlement results feed back into the AI's decision-making.
 
-Built-in mechanisms prevent malicious or low-quality signals:
+- On-chain prediction events linked to real trades
+- Community accuracy influences future trade scoring
+- Transparent settlement with verifiable outcomes
 
-- Toxic combination detection
-- Anomalous frequency detection
-- Direction conflict resolution
-- Position concentration limits
+### Brain Link — On-Chain AI Oracle (Monad)
 
-### 4. Verifiable Execution
+Bridges Galeon's AI intelligence to on-chain protocols on Monad, enabling smart contracts to access verified trading signals.
 
-Every trade produces an auditable trail:
+### Partner Signal API
 
-- Cryptographic receipt code for each trade
-- Public verification endpoint — anyone can independently verify
-- Full signal-to-execution chain recorded
-- All performance data derived from verified trades, not self-reported
+Delivers verified trading signals to partner trading platforms via Webhook.
 
-### 5. Continuous Learning
-
-FIP learns from every outcome:
-
-- Per-source performance tracking
-- Per-pattern outcome recording
-- Automatic agent reweighting based on accuracy
-- Blocking rule evolution from trade analysis
-
----
-
-## Partner Signal API
-
-Verified trading signals delivered to partner platforms:
-
-```
-Galeon AI → OPEN Signal → Partner Platform → User Follows → CLOSE Signal → Execute
-```
-
-- Real-time Webhook push
-- Cryptographic authentication
+- Real-time OPEN/CLOSE signal push
+- Cryptographic authentication + webhook signature verification
 - Per-user follow tracking with verifiable receipts
 - License management for commercial partnerships
 
@@ -102,10 +82,11 @@ Galeon AI → OPEN Signal → Partner Platform → User Follows → CLOSE Signal
 |--------|-------|
 | Verified Trades | 8,000+ |
 | Win Rate | 58% |
-| Total Return | 551% |
+| Total Return | 551% ($4,000 → $26,000) |
 | Days in Production | 209 |
 | Signal Sources | 4+ independent agent types |
 | Supported Pairs | 200+ |
+| Chains | Base, Monad |
 
 ---
 
@@ -131,6 +112,8 @@ Galeon AI → OPEN Signal → Partner Platform → User Follows → CLOSE Signal
 | Agent Authentication Protocol | Open |
 | Verification & Receipt System | Open |
 | Partner Signal API | Open |
+| Prediction Market Contracts | Open |
+| Brain Link Contracts | Open |
 | Safety Testing Toolkit | In Development |
 | Core Trading Intelligence | Proprietary |
 
