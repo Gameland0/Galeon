@@ -1,78 +1,98 @@
 # Galeon — AI Trading Intelligence Platform
 
-**Self-evolving AI trading agent with multi-agent verification, on-chain prediction market, and open signal infrastructure.**
+**Self-evolving AI trading agent with multi-agent verification, on-chain prediction market, and Financial Intelligence Protocol (FIP).**
 
-**8,000+ verified trades** · **58% win rate** · **551% return** · **209 days in production**
+**Live:** [galeon.world](https://galeon.world)
 
 ---
 
 ## What is Galeon?
 
-Galeon is an AI-powered trading intelligence platform. It perceives market data from multiple sources, makes autonomous trading decisions, executes trades, and learns from every outcome to continuously improve.
+Galeon is an AI-powered trading intelligence platform that perceives market data from multiple sources, makes autonomous trading decisions, executes trades, and learns from every outcome.
 
 ```
-        ┌──────────────────────────────────────────────────┐
-        │                  Galeon Platform                  │
-        │                                                  │
-        │  ┌─────────┐  ┌─────────┐  ┌────────────────┐  │
-        │  │  Galeon  │  │  FIP    │  │  Prediction    │  │
-        │  │  Brain   │  │  Agent  │  │  Market        │  │
-        │  │  (AI)    │  │  Verify │  │  (Base Chain)  │  │
-        │  └────┬─────┘  └────┬────┘  └───────┬────────┘  │
-        │       │              │               │           │
-        │  ┌────┴──────────────┴───────────────┴────────┐  │
-        │  │           Execution Layer                   │  │
-        │  │   Hyperliquid · Binance · Partner API      │  │
-        │  └────────────────────────────────────────────┘  │
-        └──────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────┐
+│                     Galeon Platform                        │
+│                                                           │
+│  ┌────────────────────────────────────────────────────┐  │
+│  │              External AI Agents                     │  │
+│  │  Telegram KOLs · Smart Money · Behavioral · Meme   │  │
+│  └──────────────────────┬─────────────────────────────┘  │
+│                         ▼                                 │
+│  ┌────────────────────────────────────────────────────┐  │
+│  │          FIP — Verification Layer                   │  │
+│  │  Multi-Agent Voting · ML Scoring · Safety Blocking │  │
+│  └──────────────────────┬─────────────────────────────┘  │
+│                         ▼                                 │
+│  ┌────────────────────────────────────────────────────┐  │
+│  │          Galeon Brain — AI Decision Engine          │  │
+│  │  12-Dimension Analysis · Self-Evolution · Memory   │  │
+│  └──────────────────────┬─────────────────────────────┘  │
+│                         ▼                                 │
+│  ┌─────────────┐  ┌──────────────┐  ┌────────────────┐  │
+│  │  Execution   │  │  Prediction  │  │  Continuous    │  │
+│  │  Hyperliquid │  │  Market      │  │  Learning      │  │
+│  │  Binance     │  │  (Base)      │  │  Engine        │  │
+│  └─────────────┘  └──────────────┘  └────────────────┘  │
+└───────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## Platform Components
+## Galeon Brain — AI Trading Agent
 
-### Galeon Brain — AI Trading Agent
+The core intelligence engine. Analyzes tokens across 12 independent dimensions every cycle:
 
-The core intelligence engine. Perceives, decides, executes, and learns autonomously.
+1. **K-line Pattern** — candlestick structure, consecutive bull/bear candles
+2. **RSI** — relative strength index momentum
+3. **Funding Rate** — perpetual futures funding direction
+4. **Taker Flow** — buy/sell taker ratio
+5. **Smart Money** — whale position changes
+6. **Open Interest** — OI change direction and magnitude
+7. **OI Stage** — accumulation / distribution phase detection
+8. **EMA Cross** — exponential moving average signals
+9. **Multi-day Trend** — higher timeframe trend alignment
+10. **Top Trader LS** — top trader long/short ratio
+11. **BTC Context** — Bitcoin correlation and market regime
+12. **Behavioral** — on-chain activity and smart money flow patterns
 
-- **Multi-dimensional analysis** — OI, funding rate, taker flow, kline patterns, smart money, volume, trend
-- **7-dimensional voting system** — multiple signal sources vote independently, no single source dictates decisions
-- **ML risk scoring** — machine learning evaluates trade quality before execution
-- **Self-evolution** — learns from every trade outcome, adjusts weights, updates blocking rules automatically
-- **BTC environment awareness** — detects market regime (bull/bear/neutral) and adapts strategy in real-time
+Each dimension votes independently with a weighted score. When consensus is reached, trade executes automatically with dynamic stop-loss, three-level take-profit, and position management.
 
-### FIP — Financial Intelligence Protocol
+### Self-Evolution
 
-An open verification layer for external AI agents. Solves the problem: when multiple AI agents provide financial signals, how do you verify which ones are trustworthy?
+Galeon Brain learns from every trade outcome:
 
-- **Agent authentication** — cryptographic identity, scoped permissions, IP-bound access
-- **Signal verification** — every external signal is scored and validated before it can influence decisions
-- **Safety blocking** — toxic combination detection, anomalous frequency detection, manipulation prevention
-- **Verifiable receipts** — every trade produces a cryptographic receipt (GL-XXXXXXXX) anyone can independently verify
-- **Continuous accountability** — agent performance tracked per source, per pattern, per market condition
+- Per-dimension weight adjustment based on historical accuracy
+- Pattern performance recording — which market patterns lead to wins
+- Automatic blocking rule evolution — toxic combinations are detected and filtered
+- Source accountability — each intelligence source is tracked and reweighted
 
-### Prediction Market — Community Intelligence (Base Chain)
+---
 
-When Galeon opens a trade, a prediction event is created on Base chain. Community members stake on the outcome, and settlement results feed back into the AI's decision-making.
+## FIP — Financial Intelligence Protocol
+
+An open verification layer for AI agents in finance. When multiple AI agents provide signals, FIP verifies which ones are trustworthy.
+
+- **Agent Authentication** — cryptographic identity, scoped permissions, verifiable actions
+- **Signal Verification** — every external signal scored and validated before influencing decisions
+- **Safety Blocking** — toxic combination detection, anomalous frequency detection, manipulation prevention
+- **Verifiable Receipts** — every trade produces a cryptographic receipt anyone can independently verify
+- **Continuous Accountability** — agent performance tracked per source, per pattern, per market condition
+
+FIP is the open IaaS layer — any AI agent can plug in, but every signal is verified and every trade is provable.
+
+---
+
+## Prediction Market — Community Intelligence (Base Chain)
+
+When Galeon opens a trade, a prediction event is created on Base chain. Community members predict the outcome, and results feed back into the AI's decision-making.
 
 - On-chain prediction events linked to real trades
 - Community accuracy influences future trade scoring
 - Transparent settlement with verifiable outcomes
+- Points-based staking with leaderboard
 
-### Brain Link — On-Chain AI Oracle (Monad)
-
-Bridges Galeon's AI intelligence to on-chain protocols on Monad, enabling smart contracts to access verified trading signals.
-
-### Partner Signal API
-
-Delivers verified trading signals to partner trading platforms via Webhook.
-
-- Real-time OPEN/CLOSE signal push
-- Cryptographic authentication + webhook signature verification
-- Per-user follow tracking with verifiable receipts
-- License management for commercial partnerships
-
-[Partner Integration Guide](https://gist.github.com/csschan/9164b035f49a1fb7de4de2810c256546)
+**Contract (Base Mainnet):** `0x7127ea3c571D4e446d29E26953a3D6DdD9fF558f`
 
 ---
 
@@ -86,7 +106,7 @@ Delivers verified trading signals to partner trading platforms via Webhook.
 | Days in Production | 209 |
 | Signal Sources | 4+ independent agent types |
 | Supported Pairs | 200+ |
-| Chains | Base, Monad |
+| Analysis Dimensions | 12 |
 
 ---
 
@@ -98,9 +118,10 @@ Delivers verified trading signals to partner trading platforms via Webhook.
 | Frontend | React, TypeScript |
 | Database | MySQL |
 | ML Model | Python, LightGBM |
-| Smart Contracts | Solidity (Base, Monad) |
+| Smart Contracts | Solidity (Base) |
 | AI Reasoning | Claude / DeepSeek |
 | Execution | Hyperliquid, Binance |
+| Data Feed | Binance API, WebSocket |
 
 ---
 
@@ -111,18 +132,9 @@ Delivers verified trading signals to partner trading platforms via Webhook.
 | FIP Signal Format Standard | Open |
 | Agent Authentication Protocol | Open |
 | Verification & Receipt System | Open |
-| Partner Signal API | Open |
 | Prediction Market Contracts | Open |
-| Brain Link Contracts | Open |
 | Safety Testing Toolkit | In Development |
 | Core Trading Intelligence | Proprietary |
-
----
-
-## Links
-
-- **Live Platform:** [galeon.world](https://galeon.world)
-- **Partner API Docs:** [Integration Guide](https://gist.github.com/csschan/9164b035f49a1fb7de4de2810c256546)
 
 ---
 
